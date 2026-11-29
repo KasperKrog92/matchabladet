@@ -51,7 +51,7 @@ src/
     blog/            Blogindlæg (.mdx)
   layouts/           BaseLayout med SEO, Open Graph og JSON-LD
   lib/               og-card.ts (delingskort ved build), seo.ts (schema.org-hjælpere)
-  pages/             Forside + /anmeldelser, /guides, /blog, /ranglister, /om + /og (delingskort) + rss.xml
+  pages/             Forside + /anmeldelser, /guides, /blog, /ranglister + /og (delingskort) + rss.xml
   styles/            global.css med designtokens (Tailwind @theme)
   config.ts          Sidens navn, navigation og standard-SEO
   content.config.ts  Skemaer for indholdssamlingerne

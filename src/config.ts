@@ -24,7 +24,6 @@ export const NAV_LINKS = [
   { label: "Guides", href: "/guides" },
   { label: "Blog", href: "/blog" },
   { label: "Ranglister", href: "/ranglister" },
-  { label: "Om", href: "/om" },
 ] as const;
 
 export const SOCIAL_LINKS = [

@@ -60,7 +60,7 @@ to commit the failing state.
 
 ```
 src/
-  pages/            Routes: index, om, 404, anmeldelser/, blog/, guides/, ranglister/, og/ (share cards), rss.xml
+  pages/            Routes: index, 404, anmeldelser/, blog/, guides/, ranglister/, og/ (share cards), rss.xml; _om.astro is the archived About page (underscore = not built)
   content/          reviews/ guides/ blog/  (.mdx) + content.config.ts (Zod schemas)
   components/        SiteHeader/Footer, ReviewCard, ArticleCard, RatingBadge, TagList, ReviewMedia, ArticleSummary
   layouts/          BaseLayout.astro (SEO / Open Graph / JSON-LD)
